@@ -319,7 +319,8 @@ StartNewGame:
 	res BIT_DEBUG_MODE, [hl]
 	; fallthrough
 StartNewGameDebug:
-	call OakSpeech
+	; call OakSpeech Commented out as we want to skip the intro
+    call SkipIntroAndStartGame
 	ld c, 20
 	call DelayFrames
 
